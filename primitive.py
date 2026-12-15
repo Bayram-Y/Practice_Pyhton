@@ -54,3 +54,6 @@ print(f"test_falsy: {test_falsy} is FALSY: {bool(test_falsy)}")
 
 test_truthy = "Hello"
 print(f"test_truthy: {test_truthy} is TRUTHY: {bool(test_truthy)}")
+
+# Git commands:
+# git init  
