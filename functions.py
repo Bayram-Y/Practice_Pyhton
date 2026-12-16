@@ -7,9 +7,6 @@ Functions for the project.
 
 """
 
-from unicodedata import name
-
-
 print("=========== DEFINE vs CALL ===================")
 # build in functions > print(), type(), input() bool() int() str()
 # Function - reusable block of code that performs a specific task
@@ -43,3 +40,15 @@ def give_great(name, age): #age=28): #age=28 is a default argument
 #call
 result3 = give_great("Marcus", age=28)  # Output: Hi Marcus, you are 28 years old! and age is a keyword argument
 print("result3:", result3)
+
+print("=========== SCOPE of VARIABLES ===================")
+# Scope of variables: Local vs Global
+
+b = 100 
+
+def calculate(a, b): #2
+    c = a * b #1
+    print(f"#the c value: = {c}")
+
+    #call
+calculate(5, 50)  
