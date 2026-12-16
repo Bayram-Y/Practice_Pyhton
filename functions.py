@@ -32,3 +32,14 @@ print("result1:", result1)  # Output: How do you do, John!
 
 result2 = greeting("Bob")
 print("result2:", result2)  # Output: Hello Bob!
+
+print("=========== KEYWORD vs DEFAULT ARGUMENTs ===================")
+#Define 
+
+def give_great(name, age): #age=28): #age=28 is a default argument
+    print("give_great is executed")
+    return f"Hi {name}, you are {age} years old!"
+
+#call
+result3 = give_great("Marcus", age=28)  # Output: Hi Marcus, you are 28 years old! and age is a keyword argument
+print("result3:", result3)
