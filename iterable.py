@@ -34,3 +34,13 @@ print(f"name: {name}, hobby: {hobby} balance: {balance}")
 for key in person_obj:
     print(f"the value: {person_obj[key]}") # this is the best way to get the value of a key in a dictionary
     print(f"the key: {key}, value: {person_obj[key]}")
+
+
+print(" ======Errors handling ======")
+
+car_dict = dict(name="Toyota", year=2026, electric=True) 
+
+
+
+result = car_dict["origin"] # this will raise a KeyError because the key "origin" does not exist in the dictionary
+print(f"result: {result}")

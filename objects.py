@@ -20,3 +20,17 @@ print(result)  # 98
 
 result = math.ceil(97.7)
 print(result)  # 98
+
+print("=========== Errors Handling ===================")
+car_dict = dict(name="Toyota", year=2026, electric=True) 
+
+try:
+    print("passed here") 
+    result = car_dict["origin"] # this will raise a KeyError because the key "origin" does not exist in the dictionary
+    print("result:", result)
+except KeyError as err:
+    print(f"No origin state property found: {err}")
+else: 
+    print("Executed successfully without any errors")  
+finally:
+    print("Final closing block")      
