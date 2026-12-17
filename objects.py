@@ -22,15 +22,21 @@ result = math.ceil(97.7)
 print(result)  # 98
 
 print("=========== Errors Handling ===================")
-car_dict = dict(name="Toyota", year=2026, electric=True) 
+car_dict = dict(name="Toyota", year=2026, electric=True)
 
 try:
-    print("passed here") 
-    result = car_dict["origin"] # this will raise a KeyError because the key "origin" does not exist in the dictionary
+    print("passed here")
+    a = car_dict.speed  # this will raise an AttributeError because the attribute "speed" does not exist in the dictionary
+    # this will raise a KeyError because the key "origin" does not exist in the dictionary
+    result = car_dict["origin"]
     print("result:", result)
-except KeyError as err:
-    print(f"No origin state property found: {err}")
-else: 
-    print("Executed successfully without any errors")  
+except Exception as err:
+    print(f"General error occurred: {err}")
+# except KeyError as err:
+#     print(f"No origin state property found: {err}")
+# except AttributeError as err:
+#     print(f"AttributeError occurred: {err}")
+else:
+    print("Executed successfully without any errors")
 finally:
-    print("Final closing block")      
+    print("Final closing block")
