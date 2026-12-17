@@ -6,7 +6,7 @@ print("=======Encapsulation =========")
 """
 C++ Java > public private protected
 PHP Typescript > public private protected 
-Python > public __privat, _protected
+Python > public __private, _protected
 
 """
 
