@@ -48,3 +48,30 @@ print("new_message:", new_message)
 
 # static methods
 Person.explain()
+
+print("=========== Special/magic methods ===================")
+#Python's most common special methods include __init__, __str__, __len__, __getitem__, __setitem__, __delitem__, __iter__, __next__, __call__, and many more.
+
+
+class Car():
+
+    #state
+    description = "This class makes cars"
+
+
+    #constructor
+    def __init__(self, name, year):
+        self.name = name
+        self.year = year    
+
+    #method    
+    def start_engine(self):
+        print(f"The {self.name} engine has started.")
+
+    def stop_engine(self):
+        print(f"The {self.name} engine has stopped.")    
+
+
+my_car = Car("Ferrari", 2025)   
+my_car.start_engine()
+my_car.stop_engine()    
