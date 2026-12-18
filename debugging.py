@@ -5,6 +5,7 @@
 Python: 1. Core package 2.External 3.File
 """
 
+from PIL import Image
 import turtle
 print("======== Packages & Debugging ===========")
 
@@ -30,4 +31,19 @@ with open("material/message.txt", "r") as your_file:
     print("your_content:", your_content)
 
 
-print("DONE")
+print(" Core package DONE")
+
+print("======== Package Manager |External Packages ===========")
+print("Package Manager - pip ")
+# External Package > pypi.org
+# Python > pip, pipenv
+# Node.js > npm, yarn
+# PHP  > Composer
+# Macos >  Brew
+
+with Image.open("material/books.png") as img_obj:
+    resized_img = img_obj.resize((200, 200))
+    resized_img.show()
+    resized_img.save("material/sample.png")
+
+
