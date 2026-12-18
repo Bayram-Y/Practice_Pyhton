@@ -73,3 +73,16 @@ def introduce(**kwargs):
 # Call
 introduce(name="Justin", age=25)
 introduce(name="Shawn", age=27, single=True)
+print("============")
+
+#  print("Positional arguments:", args)
+#   print("Keyword arguments:", kwargs)
+
+
+def greeting(*args, **kwargs):
+    print("*args >", args)
+    print("**kwargs >", kwargs)
+
+#call
+
+greeting("hi", True, 10, name="John", age=22)
