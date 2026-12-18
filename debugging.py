@@ -1,7 +1,7 @@
 """ Packages & Debugging
 1. Python Packages and Core Package
 2. Package Manager & External Package
-3. Debugging 
+3. Debugging
 Python: 1. Core package 2.External 3.File
 """
 
@@ -41,9 +41,22 @@ print("Package Manager - pip ")
 # PHP  > Composer
 # Macos >  Brew
 
-with Image.open("material/books.png") as img_obj:
-    resized_img = img_obj.resize((200, 200))
-    resized_img.show()
-    resized_img.save("material/sample.png")
+# with Image.open("material/books.png") as img_obj:
+#     resized_img = img_obj.resize((200, 200))
+#     resized_img.show()
+#     resized_img.save("material/sample.png")
 
 
+print("======== Debugging ===========")
+
+
+def get_summary(*args):  # def
+    total_amount = 0
+    for a in args:
+        total_amount += a
+        return total_amount  # solve the bug via debugging
+
+
+test = 100
+result = get_summary(1, 2, 3, 4, 5)  # call
+print("result", result)
