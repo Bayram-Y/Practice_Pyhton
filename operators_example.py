@@ -1,20 +1,22 @@
+
 """
 Operators & Conditions
-1.Operators
-2.Condition
-3.Logical Operators
-
+1. Operators
+2. Condition
+3. Logical Operators
 """
 
 print(" ===== Operators ====")
-# + - = > < <= * /. // % += -+ **
 
-a = 19 
-b= 5
+# + - = > < <= * / // % += -= **
+a = 19
+b = 5
 
-print(a/b)
-result = a//b
+print(a / b)
+
+result = a // b
 left = a % b
+
 print(f"the result: {result} and left: {left}")
 
 # a = a + 100
@@ -24,13 +26,13 @@ print("a:", a)
 print("b**2", b**2)
 print("b**3", b**3)
 
-print("="*10)
+print("=" * 10)
 
-d=dict(name="Martin", age=35)
-c=dict(name="Martin", age=35)
-e=c
+d = dict(name="Martin", age=35)
+c = dict(name="Martin", age=35)
+e = c
 
-print("c==d", c==d) # only value not reference
+print("c==d", c == d)
 print(id(c), id(d), id(e))
 
 data = c is d
@@ -38,29 +40,22 @@ print("c is d:", data)
 print("c is e:", c is e)
 
 print(" ===== Condition ====")
-# checks: Truth or Falsy
+
+# Checks: Truth or Falsy
 x = 5
 
 if x > 50:
- print("Case A")
+    print("Case A")
 elif x > 10:
- print("Case B")
+    print("Case B")
 else:
- print("Case C")
-
+    print("Case C")
 
 age = 15
-# person = None
-# if age > 16:
-#    person = "adult"
-# else:
-#    person = "child"    
-
-# print("person", person) 
 
 # Ternary
 person = "adult" if age > 18 else "minor"
-print("person", person) 
+print("person", person)
 
 is_student = True
 is_admin = False
@@ -68,10 +63,10 @@ is_guest = True
 is_parent = True
 
 if not is_student:
-  print("Executed")
+    print("Executed")
 elif is_admin:
-    print("Please go to this office!")  
+    print("Please go to this office!")
 elif is_guest or is_parent:
     print("Waiting room is over there!")
 else:
-  print("Other case")        
+    print("Other case")
