@@ -7,8 +7,14 @@ print("======== What is comprohension & list comprohension =====")
 # Comprohension acts like spread operator!
 """ Comprehension general syntax:
 a) * iterable
-b) <expression> for item in iterable
-c) <expression> for item in iterable <condition>
+b) <expression> for item in iterable. | new_list = [expression for item in iterable]
+c) <expression> for item in iterable <condition> | new_list = [expression for item in iterable if condition]
+
+Python'da Dictionary Comprehension sintaksisi:
+new_dict = {key: value for item in iterable}
+
+
+
 """
 
 # list comp.
@@ -49,3 +55,4 @@ print("dict_people", dict_people)
 dict_people2 = {person[0]: person[1]
                 for person in people if person[1] > 20}  # c version
 print("dict_people2", dict_people2)
+ 
