@@ -2,7 +2,7 @@
 1. Working with list
 2.List methods
 3.Lambda function
-4. enamurate, ma and filter
+4. enumerate, ma and filter
 """
 
 print("========== Working with List ===============")
@@ -113,3 +113,47 @@ print("people(1)", people)
 people.sort(key=lambda person: person[1])
 print("people(2) via age", people)
 
+print("================= Enumerate, map and filter ============================")
+
+animals = ["dog", "cat", "fish"]  # list
+for element in enumerate(animals):
+    print("element", element)
+
+for (index, value) in enumerate(animals):
+    print(f"index: {index} and value: {value}")
+
+# similar in dictionary
+
+car_obj = dict(brand="Ferrari", year=2025)  # dict
+result = car_obj.items()
+print("result", result)
+for (key, value) in result:
+    print(f"the key: {key} and value: {value}")
+
+print("=================  map and filter ============================")
+
+cars = [
+    ("Ferrari", 78),
+    ("Toyota", 87),
+    ("Audi", 116),
+    ("BMW", 109),
+    ("Pagani", 33),
+]
+
+new_cars = []
+for car in cars:
+    new_cars.append(car[0])
+print("new_car:", new_cars)
+
+# map
+
+result_map = map(lambda car: car[0], cars)
+print(f"result_map: {result_map} and type: {type(result_map)}")
+new_cars = list(result_map)
+print(f"new_cars: {new_cars} and type: {type(new_cars)}")
+
+print("============= Filter ===============")
+# filter
+result_filter = filter(lambda car: car[1] > 80, cars)
+print(f" the result_filter: {result_filter} and type: {type(result_filter)}")
+print(list(result_filter))
