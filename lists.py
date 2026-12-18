@@ -83,3 +83,33 @@ numbs = [2, 20, 12, 100]
 new_list = sorted(numbs)
 print("numbs", numbs)
 print("new_list result:", new_list)
+
+
+# Lambda functions
+print("================= Lambda functions ============================")
+# lambda is small anonymous function!
+
+
+def calculate(x, y): return x * y  # lambda anonymous function
+
+
+result = calculate(3, 5)
+print("result:", result)
+
+people = [
+    ("Robert", 20),
+    ("Steve", 19),
+    ("Joseph", 25),
+    ("Michael", 37),
+    ("Ali", 40)
+
+]
+
+# sort by alphabet in result1 via lambda
+people.sort()
+print("people(1)", people)
+
+# sort by age via lambda
+people.sort(key=lambda person: person[1])
+print("people(2) via age", people)
+
