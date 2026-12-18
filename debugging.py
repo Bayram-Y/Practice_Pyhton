@@ -35,7 +35,7 @@ print(" Core package DONE")
 
 print("======== Package Manager |External Packages ===========")
 print("Package Manager - pip ")
-# External Package > pypi.org
+# External Package > pypi.org. | pip3 list , pip3 --version
 # Python > pip, pipenv
 # Node.js > npm, yarn
 # PHP  > Composer
